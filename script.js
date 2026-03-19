@@ -2,11 +2,11 @@
 const orderArrow = document.querySelector("#orderArrow");
 
 orderArrow.addEventListener("mouseover", function () {
-  this.src = "img/GuideArrowLight.png";
+  this.src = "images/GuideArrowLight.png";
 });
 
 orderArrow.addEventListener("mouseout", function () {
-  this.src = "img/GuideArrowBlue.png";
+  this.src = "images/GuideArrowBlue.png";
 });
 
 //"Click Here to Start" Section
@@ -26,10 +26,10 @@ const checkMark1 = document.querySelector("#checkMark1");
 toggleComplete1.addEventListener("click", function () {
   if (toggledCompleteText1.innerHTML !== "COMPLETE!") {
     toggledCompleteText1.innerHTML = "COMPLETE!";
-    checkMark1.src = "img/Green-Circle.png";
+    checkMark1.src = "images/Green-Circle.png";
   } else {
     toggledCompleteText1.innerHTML = "Mark Complete";
-    checkMark1.src = "img/Blank-Circle.png";
+    checkMark1.src = "images/Blank-Circle.png";
   }
 });
 
@@ -50,10 +50,10 @@ const checkMark2 = document.querySelector("#checkMark2");
 toggleComplete2.addEventListener("click", function () {
   if (toggledCompleteText2.innerHTML !== "COMPLETE!") {
     toggledCompleteText2.innerHTML = "COMPLETE!";
-    checkMark2.src = "img/Green-Circle.png";
+    checkMark2.src = "images/Green-Circle.png";
   } else {
     toggledCompleteText2.innerHTML = "Mark Complete";
-    checkMark2.src = "img/Blank-Circle.png";
+    checkMark2.src = "images/Blank-Circle.png";
   }
 });
 
@@ -74,10 +74,10 @@ const checkMark3 = document.querySelector("#checkMark3");
 toggleComplete3.addEventListener("click", function () {
   if (toggledCompleteText3.innerHTML !== "COMPLETE!") {
     toggledCompleteText3.innerHTML = "COMPLETE!";
-    checkMark3.src = "img/Green-Circle.png";
+    checkMark3.src = "images/Green-Circle.png";
   } else {
     toggledCompleteText3.innerHTML = "Mark Complete";
-    checkMark3.src = "img/Blank-Circle.png";
+    checkMark3.src = "images/Blank-Circle.png";
   }
 });
 
@@ -98,9 +98,9 @@ const checkMark4 = document.querySelector("#checkMark4");
 toggleComplete4.addEventListener("click", function () {
   if (toggledCompleteText4.innerHTML !== "COMPLETE!") {
     toggledCompleteText4.innerHTML = "COMPLETE!";
-    checkMark4.src = "img/Green-Circle.png";
+    checkMark4.src = "images/Green-Circle.png";
   } else {
     toggledCompleteText4.innerHTML = "Mark Complete";
-    checkMark4.src = "img/Blank-Circle.png";
+    checkMark4.src = "images/Blank-Circle.png";
   }
 });
